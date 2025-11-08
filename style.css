@@ -1,0 +1,538 @@
+* {
+margin : 0;
+padding : 0;
+box-sizing : border-box;
+font-family : 'helvetica';
+}
+html,
+body {
+height : 100%;
+width : 100%;
+background-color: #FFF8ED;
+}
+main {
+    height:  100%;
+    width: 100%;
+     background-color: #FFF8ED;
+}
+
+nav {
+    width: 100%;
+    height: 60px;
+    /* background-color: rgb(34, 34, 34); */
+    display: flex;
+    padding: 10px 50px;
+    justify-content: space-evenly;
+    overflow: hidden;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    line-height: 60px;
+    font-weight: 500;
+
+}
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 35px;
+}
+.left a {
+    margin-left: 20px;
+}
+.right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 20px;
+}
+.right a {
+    margin-left: 20px;
+}
+/* .right button {
+   
+} */
+.center {
+    position: absolute;
+    top:  30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.nav-button{
+   margin-left: 20px;
+    padding: 10px 16px;
+    border-radius: 50px;
+    background-color: rgb(34, 34, 34);
+    color: white;
+    font-size: 16px; 
+    cursor: pointer;
+}
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 22vh;
+    
+}
+.hero-text span {
+    font-size: 3rem;
+    font-weight: 100;
+    font-style: italic;
+}
+.hero-text h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    font-size: 4rem;
+    margin-top: 7px;   
+}
+.hero-text p {
+    padding: 2vh;
+    font-size: 18px;
+    color: grey;
+    text-align: center;
+    line-height: 1.5;
+} 
+.hero-button {
+      margin-left: 20px;
+    padding: 10px 16px;
+    border-radius: 50px;
+    background-color: rgb(34, 34, 34);
+    color: white;
+    font-size: 16px; 
+    cursor: pointer;
+} .hero {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    perspective: 1000px;
+  }
+
+  .scene {
+    position: relative;
+    width: min(1400px, 95vw);
+    height: 380px;
+    transform-style: preserve-3d;
+  }
+
+  /* Fade mask for edges */
+  .scene::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,1) 10%, transparent 40%, transparent 60%, rgba(0,0,0,1) 90%);
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.08;
+  }
+
+  .card {
+    position: absolute;
+    width: 240px;
+    height: 320px;
+    overflow: hidden;
+    clip-path: polygon(
+      10% 0%, 100% 0%,
+      100% 85%, 90% 100%,
+      0% 100%, 0% 15%
+    );
+    border-radius: 20px;
+    background: #111;
+    box-shadow: 0 18px 40px rgba(0,0,0,.45);
+    transform-origin: center;
+  }
+
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .card:hover {
+    filter: brightness(1.1) saturate(1.05);
+  }
+
+  @media (max-width: 800px) {
+    .card { width: 180px; height: 240px; }
+  }
+.hero-image-text {
+  height: 10vh;
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 30px;
+  position: relative;
+}
+
+.hero-image-text > div {
+  position: relative;
+  flex: 1; /* equal width for each column */
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Add vertical divider line between elements */
+.hero-image-text > div:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60%; /* adjust height of line */
+  background-color: #ccc; /* line color */
+  opacity: 0.8;
+}
+
+.hero-image-text h4 {
+  font-weight: 1000;
+  text-align: center;
+}
+
+.hero-image-text p {
+  color: black;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.3;
+  padding: 8px;
+  margin: 0;
+}
+.image-container {
+    /* background-color: rgb(234, 144, 144); */
+    display: flex;
+    justify-content: center;
+    /* padding: 30px  50px; */
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: auto;
+}
+.image-container .image1 {
+    background-image: url(https://framerusercontent.com/images/IM3cQTNMMpPRboiNWrSc0mhJv4s.jpeg?scale-down-to=1024);
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 700px;
+    height: 50vh;
+    background-color: lightseagreen;
+    border-radius: 20px;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+}
+.image-container .image2 {
+
+    width: 400px;
+    height: 50vh;
+    background-color: #F2E8D8;
+    border-radius: 20px;
+    position: absolute;
+    top: 10%;
+    left: 60%;
+}
+.image-container .image3 {
+    width: 400px;
+    height: 50vh;
+    background-color: #BDAC93;
+    border-radius: 20px;
+    position: absolute;
+    top: 65%;
+    left: 10%;
+}
+.image-container .image4 {
+  background-image: url(https://framerusercontent.com/images/UTWQRqm6BWFmEOwY17Uvtp4LSlo.webp?scale-down-to=1024);
+  background-size: cover;
+  background-position: right;
+   background-repeat: no-repeat;
+    width: 700px;
+    height: 50vh;
+    background-color: #5A694E;
+    border-radius: 20px;
+    position: absolute;
+    top: 65%;
+    left: 40%;
+}
+
+.image-container h2{
+    padding-left: 20px;
+    position: absolute;
+    top: 65%;
+    font-size: 26px;
+    color: rgb(249, 253, 255);
+    
+}
+.image-container p{
+    padding-left: 20px;
+    position: absolute;
+    top: 73%;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 8px;
+    max-width: 400px;
+
+    color: rgb(255, 255, 255);
+}
+.text-only {
+   text-align: center;
+   padding:   50px 20px;
+   display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.text-only h1{
+  font-size: 50px;
+  font-weight: 800;
+
+}
+.text-only h5{
+    font-size: 18px;
+    color: grey;
+    line-height: 1.5;
+    max-width: 800px;
+}
+.down-image {
+   text-align: center;
+   padding:   200px 20px;
+   display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* background-color: #F2E8D8; */
+}
+.down-image h1{
+  font-size: 40px;
+  font-weight: 800;
+  
+
+}
+.down-image h5{
+  font-weight: 400;
+    font-size: 18px;
+    color: grey;
+    line-height: 1.5;
+    max-width: 800px;
+}
+.down-image-container{
+  /* background-color: rgb(234, 144, 144); */
+    display: flex;
+    justify-content: center;
+    /* padding: 30px  50px; */
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: auto;
+}
+/* Main section wrapper */
+.image-container-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 24px;
+  padding: 64px 48px;
+  background: #fbf3e6;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Each image card */
+.image-div1,
+.image-div2,
+.image-div3 {
+  position: relative;
+  flex: 1 1 0;
+  border-radius: 28px;
+  overflow: hidden;
+  height: clamp(260px, 32vw, 420px);
+  background: #e8ddd0;
+}
+
+/* Shared image styling */
+.image-div1 img,
+.image-div2 img,
+.image-div3 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text overlay */
+.text-overlay {
+  position: absolute;
+  left: 24px;
+  bottom: 20px;
+  color: #fff;
+}
+.text-dark {
+  color: #222;
+}
+.text-overlay h3 {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 300;
+}
+.text-overlay p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* ===== Custom layout tweaks ===== */
+
+/* 1️⃣ First image: move phone right, add top padding */
+.image-div1 img {
+  object-position: 80% 20%; /* right + top offset */
+}
+
+/* 2️⃣ Second image: keep default centered */
+.image-div2 img {
+  object-position: center;
+}
+
+/* 3️⃣ Third image: move person right + small top gap */
+.image-div3 img {
+  object-position: 70% 15%;
+}
+
+/* Responsive stacking */
+@media (max-width: 900px) {
+  .image-container-div {
+    flex-direction: column;
+  }
+  .image-div1,
+  .image-div2,
+  .image-div3 {
+    height: clamp(240px, 60vw, 420px);
+  }
+}
+.big-image{
+  text-align: center;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  /* padding: 64px 48px; */
+  background: #fbf3e6;
+}
+.features-task{
+
+  padding: 50px 20px;
+}
+.features-task h1{
+  line-height: 3rem;
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+}
+.features-task p{
+  
+    font-size: 18px;
+    color: grey;
+    line-height: 1.8;
+    max-width: 800px;
+    text-align: center;
+    margin: 20px auto;
+}
+/* ===== Base Section Styling ===== */
+.big-image-section {
+  background: #fbf3e6;
+  padding: 80px 60px;
+  text-align: center;
+  color: #222;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ===== Heading + Subheading ===== */
+.section-header {
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===== Main Row (3 Parts) ===== */
+.content-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Columns ===== */
+.left-column,
+.right-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  text-align: left;
+}
+
+.feature-item h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.feature-item p {
+  color: #555;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* ===== Center Image ===== */
+.center-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1000px) {
+  .content-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left-column,
+  .right-column {
+    text-align: center;
+  }
+
+  .center-image img {
+    max-width: 300px;
+  }
+}
